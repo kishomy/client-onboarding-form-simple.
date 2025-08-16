@@ -75,5 +75,4 @@ Example body:
 - Dates validated against user's local date (today or later).
 - Minimal styling via Tailwind; feel free to theme.
 
-## 📄 License
-MIT
+
